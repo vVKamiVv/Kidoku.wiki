@@ -1,0 +1,32 @@
+Pick a folder and the Game tab names the engine. **Speakers** means the model is told who's talking, which also lets genders work themselves out. **Fit** means it has the **Fit text to the box** button.
+
+| Engine | Speakers | Menu images | Fit | Keep in mind |
+|---|---|---|---|---|
+| Ren'Py | Yes | Labels on plain backgrounds, and text over artwork if you turn it on | | The game starts briefly so its script can be read |
+| Unity | | | | Only games using Unity's Localization package |
+| Liar-soft | Yes | Yes | | Speakers come from the game's name plates, so they need the text reader or an image model. The plates are repainted in English too, keeping their brackets. The engine patch needs a matching build |
+| RPG Maker MV/MZ | Yes | Short images | Yes | Unlisted plugin settings stay Japanese |
+| RPG Maker XP/VX/Ace | | | Yes | Script text is only changed where it's plainly shown on screen |
+| RPG Maker 2000/2003 | | | Yes | Long messages go on to a new page |
+| Malie | Yes | | Yes | Needs a Camellia key in the game's program |
+| SiglusEngine | Yes | | Yes | The key is worked out from the game's scenes. The right-click menu and dialogs change too |
+| QLIE | Yes | | Yes | FilePackVer3.1 packs only |
+| Wolf RPG Editor | Yes | | Yes | Old archives only |
+| RealLive | Yes | | Yes | Compiler 10002 scripts only |
+| CatSystem2 | Yes | | Yes | The passphrase must be in the game's program |
+| Majiro | Yes | | Yes | ArcV3 archives only |
+| YU-RIS | Yes | | | The engine's own wrap may cut words |
+| BGI/Ethornell | Yes | | Yes | A few strings outside messages stay Japanese |
+| AdvHD | Yes | | Yes | Shift-JIS scripts only |
+| KiriKiri | Often | | Yes | Plain `.ks` scripts only, not encrypted archives or `.scn` |
+| Artemis | Yes | Plain labels and drawn names | Yes | Version 6 and 8 archives; backlog names stay Japanese. On version 8 the game's archive stays as it is, and the English goes in one of its own |
+| Softpal | Yes | | Yes | `Sv20` scripts only |
+| FVP | Yes | | Yes | Strings the script only compares stay Japanese |
+| TyranoScript | Yes | | | The engine's prompts change; other text in `.js` and HTML stays Japanese |
+| NScripter | Yes | | Yes | Old saves won't line up with the new script |
+
+Ren'Py, Unity, Liar-soft and RPG Maker MV/MZ are the longest-tested. The other engines were tested on real game files, and so far only Artemis has been played through in game.
+
+---
+
+[← `>>9` Stopping, starting over and undoing](Stopping-starting-over-and-undoing) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>11` Command line →](Command-line)
