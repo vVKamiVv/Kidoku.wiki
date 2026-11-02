@@ -19,4 +19,4 @@ To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** agai
 
 Some labels come out short or vague, because a menu gives the model little to go on. A label like `Volume` is worth checking against what the setting really does.
 
-Ren'Py games can go further: see [Text over artwork](Text-over-artwork).
+Ren'Py games and Unity games with Yarn Spinner can go further: see [Text over artwork](Text-over-artwork).

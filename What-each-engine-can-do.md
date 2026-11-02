@@ -3,7 +3,7 @@ Pick a folder and the Game tab names the engine. **Speakers** means the model is
 | Engine | Speakers | Menu images | Fit | Keep in mind |
 |---|---|---|---|---|
 | Ren'Py | Yes | Labels on plain backgrounds, and text over artwork if you turn it on | | The game starts briefly so its script can be read |
-| Unity | | | | Only games using Unity's Localization package |
+| Unity | Yarn Spinner games | Yarn Spinner games: text over artwork if you turn it on | | Only games using Unity's Localization package or Yarn Spinner. On Yarn Spinner games the text the code holds changes too, so menus and scores come out in English, and labels shrink to fit their boxes |
 | Liar-soft | Yes | Yes | | Speakers come from the game's name plates, so they need the text reader or an image model. The plates are repainted in English too, keeping their brackets. The engine patch needs a matching build |
 | RPG Maker MV/MZ | Yes | Short images | Yes | Unlisted plugin settings stay Japanese |
 | RPG Maker XP/VX/Ace | | | Yes | Script text is only changed where it's plainly shown on screen |
