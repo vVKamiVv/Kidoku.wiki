@@ -15,7 +15,3 @@ rows=3
 - A saved width only ever comes down. To raise it, edit the file.
 - Only width is measured, because the model can't count rows reliably. Set `rows=` by hand if you need to. It only matters on Artemis and NScripter, which start a new page by themselves.
 - YU-RIS and TyranoScript wrap text themselves, so they don't have this button.
-
----
-
-[← `>>6` The log](The-log) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>8` Menu images →](Menu-images)

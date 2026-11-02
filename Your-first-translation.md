@@ -8,10 +8,8 @@ Each line shows in the log as it's translated. At 90 to 200 lines a minute, depe
 
 On most engines, a long line the same speaker says again is translated once and reused, so it reads the same both times.
 
-> **The game only changes at the end of a run.** You can stop and carry on as often as you like, but the English goes in when the run finishes. See [`>>9`](Stopping-starting-over-and-undoing) to try it partway.
+> **The game only changes at the end of a run.** You can stop and carry on as often as you like, but the English goes in when the run finishes. See [Stopping, starting over and undoing](Stopping-starting-over-and-undoing) to try it partway.
 
 Your original files are backed up before anything changes, so **Remove translation** can always put them back.
 
----
-
-[← `>>1` Set it up](Set-it-up) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>3` The Game tab →](The-Game-tab)
+**Next:** fix anything that reads wrong with [Genders and linked names](Genders-and-linked-names), or see [When something goes wrong](When-something-goes-wrong).

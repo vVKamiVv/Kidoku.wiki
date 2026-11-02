@@ -26,7 +26,3 @@ Pick a folder and the Game tab names the engine. **Speakers** means the model is
 | NScripter | Yes | | Yes | Old saves won't line up with the new script |
 
 Ren'Py, Unity, Liar-soft and RPG Maker MV/MZ are the longest-tested. The other engines were tested on real game files, and so far only Artemis has been played through in game.
-
----
-
-[← `>>9` Stopping, starting over and undoing](Stopping-starting-over-and-undoing) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>11` Command line →](Command-line)

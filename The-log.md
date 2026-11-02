@@ -5,7 +5,3 @@
 Each translated line lands in the log as a post, and the moon fills with progress. Turn **SHOW LINES** off to hide the text, which is handy if someone's looking at your screen. The progress bar keeps going.
 
 Warnings also appear here, such as how many lines stayed in Japanese.
-
----
-
-[← `>>5` The Game Data tab](The-Game-Data-tab) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>7` Making text fit the box →](Making-text-fit-the-box)

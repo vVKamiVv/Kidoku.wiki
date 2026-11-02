@@ -1,0 +1,9 @@
+Get [Rust](https://rustup.rs), the current stable version:
+
+```bash
+git clone https://github.com/vVKamiVv/Kidoku.git
+cd Kidoku/app
+cargo build --release
+```
+
+Then open **Kidoku.bat** in place of the installed app.

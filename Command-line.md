@@ -16,7 +16,3 @@ vntl pull meikiocr
 - `write` puts what's saved so far into the game, without the model.
 
 The [README](https://github.com/vVKamiVv/Kidoku#readme) lists every command and option.
-
----
-
-[← `>>10` What each engine can do](What-each-engine-can-do) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>12` Your files →](Your-files)

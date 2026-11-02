@@ -17,7 +17,3 @@ Everything the app keeps sits in `vntl_work/` in the game's folder.
 Next to each changed game file, `*.vntl-orig` is the untouched original.
 
 This project holds no game files. Please use the app on games you own.
-
----
-
-[← `>>11` Command line](Command-line) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>13` When something goes wrong →](When-something-goes-wrong)

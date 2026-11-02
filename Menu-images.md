@@ -11,19 +11,6 @@ On Ren'Py the app looks through every PNG, WebP and JPEG in the game, not just t
 
 On Artemis, names drawn as pictures are read whole and spelled as your character list has them, so a name with no English stays Japanese.
 
-### Text over artwork
-
-Ren'Py games can go further with **Text over artwork**, which needs the text reader and an image model. The reader looks through each picture for Japanese rows, then the app covers each one with a patch built from the pixels around it and writes the English on top in white with a dark edge.
-
-This is off by default for good reasons:
-
-- It can take minutes: about 90 seconds for 400 pictures on a test game
-- The patch shows, above all over faces or fine detail
-- The reader can take a shape for text, and then a piece of the picture is painted over
-- It reads PNG, WebP and JPEG, so pictures in other formats stay as they are
-
-Your game's own files aren't changed, and **Remove translation** takes the pictures out. What it found is saved in `vntl_work/art_rows.json`, so a stopped run carries on.
-
 To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** again. Each line is the reading, then the English:
 
 ```text
@@ -32,6 +19,4 @@ To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** agai
 
 Some labels come out short or vague, because a menu gives the model little to go on. A label like `Volume` is worth checking against what the setting really does.
 
----
-
-[← `>>7` Making text fit the box](Making-text-fit-the-box) &nbsp;&nbsp;|&nbsp;&nbsp; [`>>9` Stopping, starting over and undoing →](Stopping-starting-over-and-undoing)
+Ren'Py games can go further: see [Text over artwork](Text-over-artwork).
