@@ -25,4 +25,4 @@ Pick a folder and the Game tab names the engine. **Speakers** means the model is
 | TyranoScript | Yes | | | The engine's prompts change; other text in `.js` and HTML stays Japanese |
 | NScripter | Yes | | Yes | Old saves won't line up with the new script |
 
-Ren'Py, Unity, Liar-soft and RPG Maker MV/MZ are the longest-tested. The other engines were tested on real game files, and so far only Artemis has been played through in game.
+Ren'Py, Unity, Liar-soft and RPG Maker MV/MZ are the longest-tested. The other engines were tested on real game files, and so far Ren'Py, Liar-soft and Artemis have been played through in game.
