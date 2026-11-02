@@ -10,7 +10,6 @@
 | **The model found no long row of text** | Use a screenshot of a longer message |
 | **N lines kept in Japanese** | Run **Translate** again: only those lines are retried. On RPG Maker, an image model retries them too |
 | **Changed since vntl wrote it** | A game update changed the file. Press **Remove translation**, then **Translate** |
-| **Target language must be one word** | Use one word in the language slot, like `english` |
 | Text runs off the box, or words break in half | Use **Fit text to the box**. See [Making text fit the box](Making-text-fit-the-box) |
 | A name or menu is still Japanese | It's probably drawn into an image. See [Menu images](Menu-images) |
 | Wrong name or spelling | Fix the English name on the Game Data tab, then **Translate** |
