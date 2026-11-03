@@ -17,7 +17,7 @@
 | Install the app and get a model | [Install Kidoku](Install-Kidoku) |
 | Translate a game | [Your first translation](Your-first-translation) |
 | See if my game works | [What each engine can do](What-each-engine-can-do) |
-| Pick a model for my graphics card | [The Recommended tab](The-Recommended-tab) |
+| Pick a model for my graphics card | [Model Download](Model-Download) |
 | Fix a wrong name or pronoun | [Genders and linked names](Genders-and-linked-names) |
 | Stop text running off the box | [Making text fit the box](Making-text-fit-the-box) |
 | Translate menus drawn as images | [Menu images](Menu-images) |
@@ -36,9 +36,9 @@
 
 - [The Game tab](The-Game-tab)
 - [The Model tab](The-Model-tab)
-- [The Recommended tab](The-Recommended-tab)
 - [The Game Data tab](The-Game-Data-tab)
 - [The log](The-log)
+- [Model Download](Model-Download)
 
 **Better translations**
 

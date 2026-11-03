@@ -1,13 +1,13 @@
-With an image model picked and **Translate menu images** on, the app finds the text in interface images, translates each screen together, and paints the English in. The text reader reads the labels, and the image model only reads what the reader can't, like a label running down the image. Without the text reader, the image model reads them all, which takes much longer.
+With an image model picked and **Translate menu images** on, the app reads the text in interface images, translates each screen together, and paints the English in. The text reader does most of the reading. Without it, the image model reads everything, which is much slower.
 
-The English is drawn in the font on your PC closest to the game's own lettering. The app finds it by redrawing the Japanese in each font and comparing the shapes, once per game, and saves the choice. The **Font pack** on the Recommended tab adds 20 free Japanese fonts to choose from, and a game matches again once after you get it.
+The English uses the font on your PC closest to the game's lettering, chosen once per game. The **Font pack** under Model Download adds 20 more Japanese fonts to choose from.
 
 Only text on a plain or transparent background is repainted. That protects your game's art, so these stay in Japanese:
 
 - Text drawn over artwork, like a name on a character portrait
 - Anything joined to a picture, so the app can't tell where the text ends
 
-On Ren'Py the app looks through every PNG, WebP and JPEG in the game, not just the `gui` folder. A tall picture only counts if it has a plain backdrop, so characters are left alone, and a label on a picture has to read the same at two sizes before it's touched.
+On Ren'Py, every picture in the game is checked, and characters are left alone.
 
 On Artemis, names drawn as pictures are read whole and spelled as your character list has them, so a name with no English stays Japanese.
 
@@ -17,6 +17,6 @@ To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** agai
 読み取り = The English label
 ```
 
-Some labels come out short or vague, because a menu gives the model little to go on. A label like `Volume` is worth checking against what the setting really does.
+A menu gives the model little to go on, so check vague labels like `Volume` against what the setting does.
 
 Ren'Py games and Unity games with Yarn Spinner can go further: see [Text over artwork](Text-over-artwork).

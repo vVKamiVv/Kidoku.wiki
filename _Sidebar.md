@@ -9,9 +9,9 @@
 
 - [The Game tab](The-Game-tab)
 - [The Model tab](The-Model-tab)
-- [The Recommended tab](The-Recommended-tab)
 - [The Game Data tab](The-Game-Data-tab)
 - [The log](The-log)
+- [Model Download](Model-Download)
 
 **Better translations**
 

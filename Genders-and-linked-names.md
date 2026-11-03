@@ -1,10 +1,10 @@
 **Genders work themselves out.** With an image model picked, each run reads a sample of the lines around each character with a blank gender, and fills it in. The log says what it decided.
 
-On Ren'Py games that keep each character's art in a folder named after their speaker code, like `images/char/ch_07_ab/`, the model also looks at the character's sprite. The sprite wins if the two disagree, and the log flags that, so those are the rows to check. If the sprite could be either, the lines decide.
+On Ren'Py games that keep each character's art in a folder named after their speaker code, the model also looks at the sprite. The sprite wins if the two disagree, and the log flags those rows to check.
 
-**Other names of one character are linked too.** On Ren'Py, the script often shows that two names are one person: a speaker code like `kd_q` belongs with `kd`, and a name variable like `pc2` belongs with `pc`. Those names share one answer, so a disguise follows the character's sprite and not its label, and the model is told they're aliases. Your rows stay as they are, and the log lists each link. A gender you set yourself on a row always stays.
+**Other names of one character are linked too.** On Ren'Py, the script often shows that two names are one person, like the speaker codes `kd_q` and `kd`. Those share one answer, and the model is told they're the same person. The log lists each link.
 
-The script can be wrong about this, so the **Game Data** tab lists these links under **Linked names**. Press **Unlink** on any that are really two people, or **Link** to put one back. The next **Translate** uses your choice.
+The script can be wrong, so the **Game Data** tab lists these under **Linked names**. Press **Unlink** on any that are really two people.
 
 - Anything you set by hand is left alone.
 - Unclear answers stay blank and get asked again next run.

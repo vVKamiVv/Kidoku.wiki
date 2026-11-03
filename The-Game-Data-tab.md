@@ -1,12 +1,12 @@
-This tab holds what the app knows about the game. All of it is optional and editable, and the character list is the best way to improve a translation.
+What the app knows about the game. All of it is optional, and the character list does the most for a translation.
 
-**Import VN data from VNDB** is the quick way to fill it in. The box starts with the folder's name; change it to the game's title or its VNDB id, like `v17`, if that finds the wrong game. It only sends that title to [vndb.org](https://vndb.org), and it only fills blanks, so your spellings, genders and edits stay, and so do names from an official translation. Import before your first run: genders from VNDB save the image model the guesswork, and you get a character list straight away.
+**Import VN data from VNDB** fills it in. The box starts with the folder's name: use the game's title or VNDB id, like `v17`, if that finds the wrong game. Only the title is sent to [vndb.org](https://vndb.org), and it only fills blanks, so your edits stay. Import before your first run, so the genders are known from the start.
 
-VNDB can spell names differently from the game, so point the app at an official translation if you have one, or fix them in the list. Where VNDB says a character turns out differently, the list has them as they appear, so it spoils nothing.
+VNDB can spell names differently from the game, so fix them in the list if needed. Characters are listed as they first appear, so it spoils nothing.
 
-**Synopsis** goes to the model with the character notes. It's cut to about 1,000 letters on import, and it takes room in every prompt, so keep it short.
+**Synopsis** goes to the model in every prompt, so keep it short.
 
-**Descriptions** are for you. Pick a character to read or edit theirs. They don't go to the model.
+**Descriptions** are for you, and don't go to the model.
 
 **Characters** tells the model who's who:
 

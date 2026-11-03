@@ -2,6 +2,10 @@
   <img src="https://raw.githubusercontent.com/vVKamiVv/Kidoku/main/docs/thread.png" alt="The Kidoku window during a run, with Japanese and English lines in the log" width="100%">
 </p>
 
-Each translated line lands in the log as a post, and the moon fills with progress. Turn **SHOW LINES** off to hide the text, which is handy if someone's looking at your screen. The progress bar keeps going.
+The right side of the window has three pages: **LOG**, **MODEL DOWNLOAD** and **ABOUT**.
 
-Warnings also appear here, such as how many lines stayed in Japanese.
+**LOG** shows each translated line as a post, along with warnings such as how many lines stayed in Japanese. Turn **SHOW LINES** off to hide the text.
+
+**MODEL DOWNLOAD** is where you get models: see [Model Download](Model-Download).
+
+**ABOUT** has the version you're running, links to the project, and **What's new** when an update is out. The update settings are there too: see [Updating and removing Kidoku](Updating-and-removing).

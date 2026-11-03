@@ -1,4 +1,4 @@
-This page is for anyone who wants to change Kidoku or add to it. It covers how the parts fit together and where to look for each job. [Adding an engine](Adding-an-engine) and [Testing your changes](Testing-your-changes) take it from there.
+How Kidoku's code fits together, for anyone changing it. [Adding an engine](Adding-an-engine) and [Testing your changes](Testing-your-changes) follow on.
 
 ## One library, two programs
 
@@ -33,7 +33,7 @@ Errors are plain sentences: every function that can fail returns `R<T>`, which i
 |---|---|
 | `lib.rs` | Safe writing to game files, backups, Remove translation, downloads |
 | `pipeline.rs` | The whole run: names, notes, genders, the model, the cache, and `SCRIPT_ENGINES` |
-| `llm.rs` | Talking to the model server, the prompts, and the models on the Recommended tab |
+| `llm.rs` | Talking to the model server, the prompts, and the models on Model Download |
 | `text.rs` | Telling Japanese apart, the reply checks, markup, punctuation for old engines |
 | `code.rs` | Finding text that a game's own program code shows, and leaving what it compares alone |
 | `renpy.rs` | Ren'Py, plus `detect` for every engine and the `Cache` the translations are saved in |

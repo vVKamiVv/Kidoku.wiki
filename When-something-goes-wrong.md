@@ -1,10 +1,10 @@
 | What you see | What to do |
 |---|---|
 | **Can't reach** the server | Start Ollama, then press **Refresh** |
-| **No models yet, see Recommended** | Press **Get** on the **Recommended** tab, or `ollama pull` one, then **Refresh** |
+| **No models yet, see Model Download** | Press **Get** under **Model Download**, or `ollama pull` one, then **Refresh** |
 | **No folder selected**, or no engine found | Pick the folder that holds the game's `.exe` |
 | The engine is named but it won't run | Check [What each engine can do](What-each-engine-can-do) |
-| **Fitting text needs the text reader or an image model** | Get one on the **Recommended** tab |
+| **Fitting text needs the text reader or an image model** | Get one under **Model Download** |
 | **The text reader only measures Japanese text** | Use a screenshot with a Japanese line, or pick an image model |
 | **Download failed** | Check that Ollama is running and that the disk has room. The log has the reason |
 | **The model found no long row of text** | Use a screenshot of a longer message |

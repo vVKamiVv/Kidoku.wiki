@@ -10,7 +10,7 @@
 | Translating names and menu terms on RPG Maker | The VN model does it, less reliably |
 | Retrying RPG Maker lines that failed the checks | They stay in Japanese |
 
-**Memory** is how many earlier lines the model sees, from 6 to 24. The model starts from this many and keeps up to twice as many before forgetting the oldest in one go, which keeps it fast. You can move it during a run, and it applies to new lines. More reads better and runs a little slower:
+**Memory** is how many earlier lines the model sees, from 6 to 24. More reads better and runs a little slower, and it can change during a run:
 
 | Memory | Lines per minute |
 |---|---|
