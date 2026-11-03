@@ -11,7 +11,8 @@ Everything the app keeps sits in `vntl_work/` in the game's folder.
 | `plates.json` | Liar-soft: what each name plate says |
 | `image_labels.txt` | Menu labels and their English |
 | `image_reads.json` | What was read in each image |
-| `painted/` | Repainted Artemis images, which go back in with each write |
+| `art_rows.json` | Where text was found over artwork |
+| `painted/` | Repainted Artemis and Unity images, which go back in with each write |
 | `dump.json` | Ren'Py: the script as read from the game |
 
 Next to each changed game file, `*.vntl-orig` is the untouched original.

@@ -7,3 +7,5 @@ cargo build --release
 ```
 
 Then open **Kidoku.bat** in place of the installed app.
+
+To change the code, start with [How the code works](How-the-code-works).

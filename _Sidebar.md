@@ -32,6 +32,12 @@
 - [Updating and removing Kidoku](Updating-and-removing)
 - [Building it yourself](Building-it-yourself)
 
+**For developers**
+
+- [How the code works](How-the-code-works)
+- [Adding an engine](Adding-an-engine)
+- [Testing your changes](Testing-your-changes)
+
 **Help**
 
 - [When something goes wrong](When-something-goes-wrong)

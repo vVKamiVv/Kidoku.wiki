@@ -23,6 +23,7 @@
 | Translate menus drawn as images | [Menu images](Menu-images) |
 | Go back to Japanese | [Stopping, starting over and undoing](Stopping-starting-over-and-undoing) |
 | Solve an error | [When something goes wrong](When-something-goes-wrong) |
+| Change the code or add an engine | [How the code works](How-the-code-works) |
 
 ## All pages
 
@@ -57,6 +58,12 @@
 - [Command line](Command-line)
 - [Updating and removing Kidoku](Updating-and-removing)
 - [Building it yourself](Building-it-yourself)
+
+**For developers**
+
+- [How the code works](How-the-code-works)
+- [Adding an engine](Adding-an-engine)
+- [Testing your changes](Testing-your-changes)
 
 **Help**
 
