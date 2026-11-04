@@ -10,6 +10,8 @@
 | Translating names and menu terms on RPG Maker | The VN model does it, less reliably |
 | Retrying RPG Maker lines that failed the checks | They stay in Japanese |
 
+**Menu reading model** is optional. It reads the Japanese in menu images, and the image model still writes their English. A model good at reading can be poor at English: on a BGI game, Qwen 2.5 VL 7B reading with Gemma 3 12B writing got 93% of labels right, against 87% for Gemma 3 12B alone, in about half the time.
+
 **Memory** is how many earlier lines the model sees, from 6 to 24. More reads better and runs a little slower, and it can change during a run:
 
 | Memory | Lines per minute |

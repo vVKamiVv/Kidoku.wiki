@@ -16,10 +16,10 @@ Pick a folder and the Game tab names the engine. **Speakers** means the model is
 | CatSystem2 | Yes | | Yes | The passphrase must be in the game's program |
 | Majiro | Yes | | Yes | ArcV3 archives only |
 | YU-RIS | Yes | | | The engine's own wrap may cut words |
-| BGI/Ethornell | Yes | | Yes | A few strings outside messages stay Japanese |
+| BGI/Ethornell | Yes | Labels and buttons | Yes | Buttons with a textured face stay Japanese |
 | AdvHD | Yes | | Yes | Shift-JIS scripts only |
 | KiriKiri | Often | | Yes | Plain `.ks` scripts only, not encrypted archives or `.scn` |
-| Artemis | Yes | Plain labels and drawn names | Yes | Version 6 and 8 archives; backlog names stay Japanese. On version 8 the game's archive stays as it is, and the English goes in one of its own |
+| Artemis | Yes | Plain labels and drawn names | Yes | Version 6 and 8 archives. On version 8 the game's archive stays as it is, and the English goes in one of its own |
 | Softpal | Yes | | Yes | `Sv20` scripts only |
 | FVP | Yes | | Yes | Strings the script only compares stay Japanese |
 | TyranoScript | Yes | | | The engine's prompts change; other text in `.js` and HTML stays Japanese |

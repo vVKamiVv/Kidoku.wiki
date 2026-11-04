@@ -12,7 +12,7 @@ Everything the app keeps sits in `vntl_work/` in the game's folder.
 | `image_labels.txt` | Menu labels and their English |
 | `image_reads.json` | What was read in each image |
 | `art_rows.json` | Where text was found over artwork |
-| `painted/` | Repainted Artemis and Unity images, which go back in with each write |
+| `painted/` | Repainted Artemis, BGI and Unity images, which go back in with each write |
 | `dump.json` | Ren'Py: the script as read from the game |
 
 Next to each changed game file, `*.vntl-orig` is the untouched original.
