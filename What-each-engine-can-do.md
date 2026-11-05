@@ -9,10 +9,10 @@ Pick a folder and the Game tab names the engine. **Speakers** means the model is
 | RPG Maker XP/VX/Ace | | | Yes | Script text is only changed where it's plainly shown on screen |
 | RPG Maker 2000/2003 | | | Yes | Long messages go on to a new page |
 | Malie | Yes | | Yes | Needs a Camellia key in the game's program |
-| SiglusEngine | Yes | | Yes | The key is worked out from the game's scenes. The right-click menu and dialogs change too |
+| SiglusEngine | Yes | System pictures | Yes | The key is worked out from the game's scenes. The right-click menu and dialogs change too |
 | QLIE | Yes | | Yes | FilePackVer3.1 packs only |
 | Wolf RPG Editor | Yes | | Yes | Old archives only |
-| RealLive | Yes | | Yes | Compiler 10002 scripts only |
+| RealLive | Yes | | Yes | Compiler 10002 scripts only. The right-click menu and dialogs change too |
 | CatSystem2 | Yes | | Yes | The passphrase must be in the game's program |
 | Majiro | Yes | | Yes | ArcV3 archives only |
 | YU-RIS | Yes | | | The engine's own wrap may cut words |

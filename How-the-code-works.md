@@ -54,6 +54,7 @@ Errors are plain sentences: every function that can fail returns `R<T>`, which i
 | `ocr.rs` | The text reader: two small models that run on the CPU |
 | `inpaint.rs` | Fills in where text sat over artwork, with LaMa on the CPU |
 | `avif.rs` | Decodes AVIF pictures, with rav1d |
+| `g00.rs` | Reads and writes SiglusEngine and RealLive pictures, each cut (a button's states) a picture of its own |
 | `fonts.rs` | Picks the font on the PC closest to a game's own lettering |
 | `fit.rs` | Measures a game's message box from a screenshot |
 
