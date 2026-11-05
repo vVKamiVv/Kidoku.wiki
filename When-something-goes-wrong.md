@@ -18,4 +18,4 @@
 | **VNDB import failed** | The log has the reason. It needs an internet connection, and VNDB limits how often it can be asked |
 | Translation is very slow | Check **Live usage**. A yellow model meter means it spilled into RAM |
 
-Still stuck? Copy the last lines of the log. They usually say what went wrong.
+Still stuck? The last lines of the log usually say what went wrong. To report it, press **Save log…** on the **ABOUT** page and attach the file to an [issue](https://github.com/vVKamiVv/Kidoku/issues/new/choose). The file lists your Kidoku version, PC and models too. The game's own lines stay out of it, and your Windows user name is taken out of paths.

@@ -8,4 +8,4 @@ The right side of the window has three pages: **LOG**, **MODEL DOWNLOAD** and **
 
 **MODEL DOWNLOAD** is where you get models: see [Model Download](Model-Download).
 
-**ABOUT** has the version you're running, links to the project, and **What's new** when an update is out. The update settings are there too: see [Updating and removing Kidoku](Updating-and-removing).
+**ABOUT** has the version you're running, links to the project, and **What's new** when an update is out. The update settings are there too: see [Updating and removing Kidoku](Updating-and-removing). **Save log…** writes the log, with your PC and models, to a text file for a bug report.
