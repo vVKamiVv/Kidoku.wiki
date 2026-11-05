@@ -19,6 +19,7 @@
 - [Making text fit the box](Making-text-fit-the-box)
 - [Menu images](Menu-images)
 - [Text over artwork](Text-over-artwork)
+- [How Kidoku handles the models](How-Kidoku-handles-the-models)
 
 **Managing a game**
 

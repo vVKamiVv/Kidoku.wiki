@@ -50,8 +50,10 @@ Errors are plain sentences: every function that can fail returns `R<T>`, which i
 
 | File | What it does |
 |---|---|
-| `menus.rs` | Finds text in images, gets it read and translated, and paints English over it |
+| `menus.rs` | Finds text in images, gets it read and translated, checks the English against the story model, and paints English over it |
 | `ocr.rs` | The text reader: two small models that run on the CPU |
+| `inpaint.rs` | Fills in where text sat over artwork, with LaMa on the CPU |
+| `avif.rs` | Decodes AVIF pictures, with rav1d |
 | `fonts.rs` | Picks the font on the PC closest to a game's own lettering |
 | `fit.rs` | Measures a game's message box from a screenshot |
 

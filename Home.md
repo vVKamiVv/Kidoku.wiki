@@ -21,6 +21,7 @@
 | Fix a wrong name or pronoun | [Genders and linked names](Genders-and-linked-names) |
 | Stop text running off the box | [Making text fit the box](Making-text-fit-the-box) |
 | Translate menus drawn as images | [Menu images](Menu-images) |
+| Know why a model got something wrong | [How Kidoku handles the models](How-Kidoku-handles-the-models) |
 | Go back to Japanese | [Stopping, starting over and undoing](Stopping-starting-over-and-undoing) |
 | Solve an error | [When something goes wrong](When-something-goes-wrong) |
 | Change the code or add an engine | [How the code works](How-the-code-works) |
@@ -46,6 +47,7 @@
 - [Making text fit the box](Making-text-fit-the-box)
 - [Menu images](Menu-images)
 - [Text over artwork](Text-over-artwork)
+- [How Kidoku handles the models](How-Kidoku-handles-the-models)
 
 **Managing a game**
 

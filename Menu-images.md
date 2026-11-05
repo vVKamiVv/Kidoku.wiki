@@ -9,7 +9,9 @@ Only text on a plain or transparent background is repainted. That protects your 
 
 On Ren'Py, every picture in the game is checked, and characters are left alone.
 
-On BGI, menu screens are sheets of labels and buttons. Checkboxes and marks beside a label stay, and a checked strip behind a heading is drawn back under the English. The image model reads every label, since the text reader misreads their rounded lettering, so this takes several minutes. A [menu reading model](The-Model-tab) reads them better and faster.
+On BGI, menu screens are sheets of labels and buttons. Checkboxes and marks beside a label stay, and a checked or striped strip behind a label is drawn back under the English. The image model reads every label, since the text reader misreads their rounded lettering, so this takes several minutes. A [menu reading model](The-Model-tab) reads them better and faster.
+
+A label that already shows its own English under the Japanese stays as it is.
 
 On Artemis, names drawn as pictures are read whole and spelled as your character list has them, so a name with no English stays Japanese.
 
@@ -19,6 +21,8 @@ To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** agai
 読み取り = The English label
 ```
 
-A menu gives the model little to go on, so check vague labels like `Volume` against what the setting does.
+A line ending `[short]` is the English used where the full one doesn't fit.
+
+A menu gives the model little to go on, so check vague labels like `Volume` against what the setting does. With a menu reading model picked, the app checks the English itself against the story model, and remembers its corrections for every game: see [How Kidoku handles the models](How-Kidoku-handles-the-models).
 
 Ren'Py games and Unity games with Yarn Spinner can go further: see [Text over artwork](Text-over-artwork).

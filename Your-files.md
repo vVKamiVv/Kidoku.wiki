@@ -9,12 +9,14 @@ Everything the app keeps sits in `vntl_work/` in the game's folder.
 | `unlinked.txt` | Names you unlinked on the Game Data tab |
 | `font_plates.txt`, `font_menus.txt` | The fonts matched to the game's lettering. Delete one to match again, or put another font's path in it |
 | `plates.json` | Liar-soft: what each name plate says |
-| `image_labels.txt` | Menu labels and their English |
+| `image_labels.txt` | Menu labels and their English. A line ending `[short]` is used where the full English doesn't fit |
 | `image_reads.json` | What was read in each image |
 | `art_rows.json` | Where text was found over artwork |
 | `painted/` | Repainted Artemis, BGI and Unity images, which go back in with each write |
 | `dump.json` | Ren'Py: the script as read from the game |
 
 Next to each changed game file, `*.vntl-orig` is the untouched original.
+
+One file is shared by every game: `%APPDATA%\VN Translator\label_memory.txt` holds menu English the app corrected, used again wherever a label reads the same. Delete a line to stop one being used.
 
 This project holds no game files. Please use the app on games you own.
