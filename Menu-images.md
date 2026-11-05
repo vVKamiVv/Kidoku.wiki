@@ -23,6 +23,8 @@ To correct a label, edit `vntl_work/image_labels.txt` and run **Translate** agai
 
 A line ending `[short]` is the English used where the full one doesn't fit.
 
+To have the menus read and translated from scratch, as after an update that reads them better, press **Read menus again…** on the Game tab, then **Translate**. Your corrections in `image_labels.txt` go too.
+
 A menu gives the model little to go on, so check vague labels like `Volume` against what the setting does. With a menu reading model picked, the app checks the English itself against the story model, and remembers its corrections for every game: see [How Kidoku handles the models](How-Kidoku-handles-the-models).
 
 Ren'Py games and Unity games with Yarn Spinner can go further: see [Text over artwork](Text-over-artwork).

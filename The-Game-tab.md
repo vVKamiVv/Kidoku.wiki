@@ -14,3 +14,4 @@ The window only shows options your game's engine can use, so yours may have fewe
 | **Start over after changing characters or model** | Sets the saved translations aside and redoes the game | All |
 | **Read script again after a game update** | Reads the script again instead of using the saved copy | Ren'Py |
 | **Fit text to the box…** | Measures the message box from a screenshot. See [Making text fit the box](Making-text-fit-the-box) | Engines that break their own lines |
+| **Read menus again…** | Forgets what was read in the menu images and their English, so the next **Translate** does them again. See [Menu images](Menu-images) | Engines with menu images |
