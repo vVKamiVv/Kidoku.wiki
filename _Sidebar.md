@@ -25,6 +25,7 @@
 
 - [Stopping, starting over and undoing](Stopping-starting-over-and-undoing)
 - [Your files](Your-files)
+- [Sharing a translation](Sharing-a-translation)
 
 **Reference**
 
