@@ -78,7 +78,8 @@ A mistake here can ruin someone's game, so every engine writes through the same 
 - **`original(path)`** gives the game's own bytes, even after Kidoku has replaced the file. Engines always read through it, so a second run starts from the original, not from the first run's output. It refuses if a game update changed the file after Kidoku wrote it.
 - **`replace_file(path, bytes)`** keeps the game's copy as `*.vntl-orig` the first time, writes the new file under a temporary name, and only then renames it into place. If it's cut short, the game is left whole.
 - **`extend_file`** is for archives too big to rewrite. New data goes on the end, and the new index goes over the start last, so a run cut short still leaves a game that plays.
-- **`ours(path)`** marks a file Kidoku added, so that **Remove translation** (`restore`) deletes it.
+- **`add_with`** writes a file the game never had and marks it, so that **Remove translation** (`restore`) deletes it.
+- **`updated(path)`** says whether a game update replaced a file since. Every one of these leaves a `*.vntl-sum` stamp of what it wrote, and nothing writes over, shares or removes a file that no longer matches it.
 
 A few rules hold everywhere:
 

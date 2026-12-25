@@ -11,11 +11,12 @@ Everything the app keeps sits in `vntl_work/` in the game's folder.
 | `plates.json` | Liar-soft: what each name plate says |
 | `image_labels.txt` | Menu labels and their English. A line ending `[short]` is used where the full English doesn't fit |
 | `image_reads.json` | What was read in each image |
+| `image_waiting.json` | Menu images: what a stopped run had left to check, for the next one |
 | `art_rows.json` | Where text was found over artwork |
-| `painted/` | Repainted Artemis, BGI and Unity images, which go back in with each write |
+| `painted/` | Repainted images. On Artemis, BGI and Unity they go back in with each write, and text over artwork starts from them |
 | `dump.json` | Ren'Py: the script as read from the game |
 
-Next to each changed game file, `*.vntl-orig` is the untouched original.
+Next to each changed game file, `*.vntl-orig` is the untouched original and `*.vntl-sum` tells Kidoku's file from a game update's. `*.vntl-new` marks a file Kidoku added. Leave them there: **Remove translation** needs them.
 
 One file is shared by every game: `%APPDATA%\VN Translator\label_memory.txt` holds menu English the app corrected, used again wherever a label reads the same. Delete a line to stop one being used.
 
