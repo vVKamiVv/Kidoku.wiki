@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vVKamiVv/Kidoku/main/docs/tabs.png" alt="The Model and Game Data tabs" width="100%">
+  <img src="https://raw.githubusercontent.com/vVKamiVv/Kidoku/main/docs/tabs.webp" alt="The Model and Game Data tabs" width="100%">
 </p>
 
 The window only shows options your game's engine can use, so yours may have fewer than this list.

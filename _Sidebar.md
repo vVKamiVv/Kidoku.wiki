@@ -36,9 +36,9 @@
 
 **For developers**
 
-- [How the code works](How-the-code-works)
-- [Adding an engine](Adding-an-engine)
-- [Testing your changes](Testing-your-changes)
+- [How the code works](https://github.com/vVKamiVv/Kidoku/blob/main/docs/how-the-code-works.md)
+- [Adding an engine](https://github.com/vVKamiVv/Kidoku/blob/main/docs/adding-an-engine.md)
+- [Testing your changes](https://github.com/vVKamiVv/Kidoku/blob/main/docs/testing-your-changes.md)
 
 **Help**
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vVKamiVv/Kidoku/main/docs/thread.png" alt="The Kidoku window during a run, with Japanese and English lines in the log" width="100%">
+  <img src="https://raw.githubusercontent.com/vVKamiVv/Kidoku/main/docs/window.webp" alt="The Kidoku window during a run, with Japanese and English lines in the log" width="100%">
 </p>
 
 The right side of the window has three pages: **LOG**, **MODEL DOWNLOAD** and **ABOUT**.
